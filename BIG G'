@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Big G' Tours & Travel</title>
+
+<style>
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background: #f5f7fa;
+}
+
+/* Header */
+header {
+    background: #0a6ebd;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Navigation */
+nav {
+    background: #222;
+    padding: 10px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Hero */
+.hero {
+    background: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470') center/cover;
+    color: white;
+    padding: 100px 20px;
+    text-align: center;
+}
+.hero h1 {
+    font-size: 48px;
+}
+.hero button {
+    padding: 12px 25px;
+    background: #25D366;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Sections */
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* Cards */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.card {
+    background: white;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Contact Form */
+form input, form textarea {
+    width: 80%;
+    padding: 10px;
+    margin: 10px;
+}
+form button {
+    padding: 10px 20px;
+    background: #0a6ebd;
+    color: white;
+    border: none;
+}
+
+/* Footer */
+footer {
+    background: #111;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* WhatsApp Floating Button */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Big G' Tours & Travel</h1>
+    <p>Your Gateway to Unforgettable Adventures</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#tours">Tours</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+    <h1>Explore Kenya & Beyond</h1>
+    <p>Safaris | Vacations | Group Tours</p>
+    <a href="https://wa.me/254700000000">
+        <button>Book via WhatsApp</button>
+    </a>
+</div>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>
+        Big G' Tours & Travel specializes in unforgettable safari experiences, holiday packages,
+        and customized travel across Kenya and beyond. We deliver comfort, adventure, and reliability.
+    </p>
+</section>
+
+<section id="tours">
+    <h2>Popular Tours</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Maasai Mara Safari</h3>
+            <p>3 Days wildlife adventure</p>
+        </div>
+        <div class="card">
+            <h3>Diani Beach Holiday</h3>
+            <p>Relax by the ocean</p>
+        </div>
+        <div class="card">
+            <h3>Amboseli Tour</h3>
+            <p>View Mt. Kilimanjaro & elephants</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required><br>
+        <input type="email" placeholder="Your Email" required><br>
+        <textarea placeholder="Your Message"></textarea><br>
+        <button type="submit">Send Message</button>
+    </form>
+    <p>Email: info@biggtours.com</p>
+    <p>Phone: +254 700 000000</p>
+</section>
+
+<footer>
+    <p>© 2026 Big G' Tours & Travel</p>
+</footer>
+
+<!-- WhatsApp Floating Button -->
+<a class="whatsapp" href="https://wa.me/254722654138">💬</a>
+
+</body>
+</html>
